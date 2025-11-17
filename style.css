@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3c467b;
+  height: 100vh;
+}
+
+.login {
+  margin: 35px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  width: 550px;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  background-color: #6e8cfb;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.login > * {
+  flex: 1;
+}
+
+.boxleft {
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  color: white;
+  background-color: #636ccb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 0 25px 25px 0;
+}
+
+.boxright {
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.boxright h3 {
+  text-align: center;
+  color: white;
+}
+
+input {
+  padding: 10px;
+}
+
+.input-group {
+  margin-top: 20px;
+  align-items: center;
+  display: flex;
+  padding: 10px;
+}
+
+.social-icons {
+  size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.insideicon {
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+.insideicon i {
+  background-color: #3c467b;
+  padding: 20px;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+}
+
+button {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding: 10px 20px;
+  background-color: #50589c;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.input-group input {
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+}
+
+.input-group i {
+  padding: 10px;
+  color: rgb(0, 0, 0);
+}
+
+p {
+  color: white;
+}
